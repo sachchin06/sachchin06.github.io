@@ -1,10 +1,8 @@
 ---
 title: "Code Share: Internal Knowledge-Sharing Platform"
 company: "YYC taxPOD"
-employment: "Junior Developer, full-time contract, remote"
 client: "Internal (YYC taxPOD development team)"
 role: "Sole developer, code reviewed by a senior developer"
-period: "May 2023 to December 2023"
 summary: "An internal documentation platform in Laravel and MySQL with nested documents, full-text search, Markdown editing and revision history. Used by 25+ developers."
 tags: ["PHP", "Laravel", "MySQL", "SAML 2.0", "Azure AD", "Bootstrap 5", "GitHub Actions"]
 status: "Ran in production, used by 25+ developers"

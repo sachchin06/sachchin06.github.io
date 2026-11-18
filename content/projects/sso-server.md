@@ -1,10 +1,8 @@
 ---
 title: "Central Single Sign-On (SSO) Server"
 company: "YYC taxPOD"
-employment: "Junior Developer, full-time contract, remote"
 client: "Internal (YYC taxPOD)"
 role: "Sole developer, code reviewed by a senior developer"
-period: "May 2023 to December 2023"
 summary: "An OAuth 2.0 single sign-on server in Laravel and Passport that replaced separate logins across four internal applications, serving 100+ users."
 tags: ["PHP", "Laravel", "Laravel Passport", "OAuth 2.0", "MySQL", "Livewire"]
 status: "Ran in production across four internal applications"

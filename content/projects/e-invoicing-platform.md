@@ -1,10 +1,8 @@
 ---
 title: "E-Invoicing and Accounting Platform"
 company: "Boss Boleh Sdn. Bhd."
-employment: "Developer, full-time contract, remote"
 client: "Boss Boleh (product)"
 role: "Full-stack developer (Laravel and Vue 3) in a wider development team"
-period: "January 2024 to December 2024"
 summary: "Stripe payments, subscription tracking and marketing attribution for a multi-company invoicing app, including a fix for double payments on public invoices."
 tags: ["PHP", "Laravel", "Vue 3", "MySQL", "Stripe", "Tailwind CSS"]
 status: "In production"

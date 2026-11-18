@@ -1,10 +1,8 @@
 ---
 title: "SPC Data Sync Service"
 company: "Boss Boleh Sdn. Bhd."
-employment: "Developer, full-time contract, remote"
 client: "Internal (Boss Boleh)"
 role: "Sole developer, code reviewed by a senior developer"
-period: "January 2024 to December 2024"
 summary: "Rebuilt a 2,600-line procedural PHP script as a Laravel 10 service that syncs company records from MySQL to SQL Server. 18% faster, with no duplicates on re-runs."
 tags: ["PHP", "Laravel", "MySQL", "MS SQL Server", "Eloquent", "DTO pattern"]
 status: "Ran in production against 3,000+ real company records"

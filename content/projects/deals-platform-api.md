@@ -1,10 +1,8 @@
 ---
 title: "Deals and Product-Listing Platform API"
 company: "Keture (Pvt) Ltd"
-employment: "Software Engineer, freelance, remote"
 client: "Not named"
 role: "Sole back-end developer"
-period: "July 2023 to present"
 summary: "The complete back end for a deals and product-listing platform: 100 endpoints and 16 tables, built solo in Fastify and MySQL."
 tags: ["JavaScript", "Node.js", "Fastify", "MySQL", "Prisma", "AWS S3", "JWT", "OpenAPI"]
 status: "Ran in production until the client closed the business"

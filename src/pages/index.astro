@@ -5,6 +5,7 @@ import About from '../components/About.astro';
 import Experience from '../components/Experience.astro';
 import Projects from '../components/Projects.astro';
 import Skills from '../components/Skills.astro';
+import Education from '../components/Education.astro';
 import Contact from '../components/Contact.astro';
 import { getSingle } from '../lib/content';
 
@@ -18,5 +19,6 @@ const { name, headline, tagline } = about.data;
   <Experience />
   <Projects />
   <Skills />
+  <Education />
   <Contact />
 </BaseLayout>

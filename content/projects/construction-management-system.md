@@ -1,10 +1,8 @@
 ---
 title: "Thushi CMS: Construction Management System"
 company: "Keture (Pvt) Ltd"
-employment: "Software Engineer, freelance, remote"
 client: "Thushi Construction (Pvt) Ltd"
 role: "Back-end developer in a team of 6"
-period: "July 2023 to present"
 summary: "Finance, task and permission APIs for a construction management system that replaced Thushi Construction's paper-based processes. In production and used daily."
 tags: ["JavaScript", "Node.js", "Fastify", "MySQL", "Prisma", "AWS S3", "Firebase"]
 status: "In production, private internal system"

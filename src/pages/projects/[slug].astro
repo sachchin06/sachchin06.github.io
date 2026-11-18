@@ -17,17 +17,15 @@ interface Props {
 }
 
 const { project } = Astro.props;
-const { title, company, employment, client, role, period, summary, tags, status, links, screenshots } = project.data;
+const { title, company, client, role, summary, tags, status, links, screenshots } = project.data;
 const { Content } = await render(project);
 const about = await getSingle('about');
 
-// Hide lines that are empty or only repeat the company (e.g. personal projects).
+// Hide the client line when it is unnamed or only repeats the company (e.g. personal projects).
 const facts = [
   { label: 'Company', value: company },
   { label: 'Client', value: client, show: showClient(client) && client !== company },
-  { label: 'Employment', value: employment, show: employment !== company },
   { label: 'Role', value: role },
-  { label: 'Period', value: period, show: period.trim() !== '' },
   { label: 'Status', value: status },
 ].filter((f) => f.show !== false);
 ---

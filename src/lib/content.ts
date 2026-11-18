@@ -2,7 +2,7 @@ import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { getCollection, getEntry, type CollectionEntry } from 'astro:content';
 
-type SingleCollection = 'about' | 'experience' | 'skills' | 'contact';
+type SingleCollection = 'about' | 'experience' | 'education' | 'skills' | 'contact';
 
 /** Loads a one-file collection such as content/about.md. */
 export async function getSingle<C extends SingleCollection>(name: C): Promise<CollectionEntry<C>> {

@@ -45,17 +45,4 @@ roles:
       - "Built 10+ responsive Angular screens and C# .NET REST APIs, deployed to production."
       - "Moved from implementing APIs to a senior developer's specification to designing and writing my own."
     projects: ["loan-origination-system"]
-
-education:
-  - degree: "MSc Data Science"
-    institution: "University of Hertfordshire"
-    location: "UK"
-    period: "January 2025 to May 2026"
-    result: "Distinction"
-
-  - degree: "BSc (Hons) Software Engineering"
-    institution: "University of Kelaniya"
-    location: "Sri Lanka"
-    period: "February 2019 to July 2023"
-    result: "Second Class Honours (Upper Division), GPA 3.54/4.00"
 ---

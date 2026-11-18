@@ -1,10 +1,8 @@
 ---
 title: "eFinancials Core Banking: Loan Origination System"
 company: "Scienter Technologies (Pte) Ltd"
-employment: "Trainee Software Engineer, internship, hybrid"
 client: "Scienter product (eFinancials)"
 role: "Trainee software engineer in an 8-person team, front end and back end"
-period: "August 2021 to March 2022"
 summary: "Angular screens and C# .NET REST APIs for the loan origination module of a core banking product used by banks and finance companies."
 tags: ["Angular", "TypeScript", "C#", ".NET Framework", "MS SQL Server"]
 status: "Deployed to production"

@@ -1,10 +1,8 @@
 ---
 title: "Stripe Subscription & Billing API"
 company: "Personal project"
-employment: "Personal project"
 client: "Personal project"
 role: "Built solo"
-period: ""
 summary: "A Laravel 12 REST API for SaaS subscription billing on Stripe, with idempotent, order-safe webhook handling, 148 tests and CI."
 tags: ["PHP", "Laravel", "Stripe", "MySQL", "Pest", "GitHub Actions", "OpenAPI"]
 status: "Open source"

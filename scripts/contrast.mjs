@@ -22,7 +22,7 @@ const pairs = [
   ['accent', 'bg', 4.5], ['accent', 'surface', 4.5],
   ['accentHover', 'bg', 4.5],
   ['onAccent', 'accent', 4.5], ['onAccent', 'accentHover', 4.5],
-  ['accent', 'bg', 3], // focus ring
+  ['accent', 'bg', 3], // focus ring, project card hover border
 ];
 
 let failed = false;

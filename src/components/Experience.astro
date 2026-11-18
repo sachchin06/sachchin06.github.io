@@ -4,7 +4,7 @@ import Todo from './Todo.astro';
 import { getSingle } from '../lib/content';
 
 const experience = await getSingle('experience');
-const { roles, education } = experience.data;
+const { roles } = experience.data;
 
 // Map project slugs to titles so each role can link to its projects.
 const projects = new Map((await getCollection('projects')).map((p) => [p.id, p.data.title]));
@@ -57,28 +57,6 @@ const projects = new Map((await getCollection('projects')).map((p) => [p.id, p.d
       }
     </ol>
 
-    {
-      education.length > 0 && (
-        <div class="education reveal">
-          <h3 class="education-title">Education</h3>
-          <ul class="education-list">
-            {education.map((e) => (
-              <li>
-                <p class="degree">
-                  {e.degree}, {e.institution}
-                </p>
-                <p class="meta">
-                  <span>{e.period}</span>
-                  <span aria-hidden="true">·</span>
-                  <span>{e.location}</span>
-                </p>
-                {e.result && <p class="result">{e.result}</p>}
-              </li>
-            ))}
-          </ul>
-        </div>
-      )
-    }
   </div>
 </section>
 
@@ -171,50 +149,5 @@ const projects = new Map((await getCollection('projects')).map((p) => [p.id, p.d
   .label {
     color: var(--muted);
     margin-right: 0.35rem;
-  }
-
-  .education {
-    margin-top: 3rem;
-    max-width: 48rem;
-  }
-
-  .education-title {
-    font-size: 1.15rem;
-    margin-bottom: 1rem;
-  }
-
-  .education-list {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: grid;
-    gap: 1rem;
-  }
-
-  @media (min-width: 48rem) {
-    .education-list {
-      grid-template-columns: 1fr 1fr;
-    }
-  }
-
-  .education-list li {
-    padding: 1rem 1.15rem;
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    background: var(--surface);
-  }
-
-  .degree {
-    font-weight: 600;
-    margin-bottom: 0.25rem;
-  }
-
-  .education-list .meta {
-    margin-bottom: 0.25rem;
-  }
-
-  .result {
-    margin: 0;
-    font-size: 0.95rem;
   }
 </style>

@@ -1,10 +1,8 @@
 ---
 title: "MortgAIge: Notification Module"
 company: "Keture (Pvt) Ltd"
-employment: "Software Engineer, freelance, remote"
 client: "MortgAIge Inc"
 role: "Sole developer of the module, back end only"
-period: "July 2023 to present"
 summary: "Email, in-app and push notifications for a multi-organisation mortgage-lending platform, built in NestJS and SQL Server."
 tags: ["TypeScript", "NestJS", "MS SQL Server", "TypeORM", "OneSignal", "Resend", "Jest"]
 status: "Delivered to the client as an MVP"

@@ -34,6 +34,12 @@ const experience = defineCollection({
         projects: z.array(nonEmpty).default([]),
       }),
     ),
+  }),
+});
+
+const education = defineCollection({
+  loader: glob({ pattern: 'education.md', base: './content' }),
+  schema: z.object({
     education: z
       .array(
         z.object({
@@ -78,11 +84,8 @@ const projects = defineCollection({
     z.object({
       title: nonEmpty,
       company: nonEmpty,
-      employment: nonEmpty,
       client: nonEmpty,
       role: nonEmpty,
-      // May be empty, in which case the period is hidden.
-      period: z.string().default(''),
       summary: nonEmpty,
       tags: z.array(nonEmpty).default([]),
       status: nonEmpty,
@@ -114,4 +117,4 @@ const projects = defineCollection({
     }),
 });
 
-export const collections = { about, experience, skills, contact, projects };
+export const collections = { about, experience, education, skills, contact, projects };
