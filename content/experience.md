@@ -2,13 +2,13 @@
 roles:
   - company: "Keture (Pvt) Ltd"
     title: "Software Engineer"
-    type: "Freelance"
+    type: "Project-based"
     location: "Sri Lanka (remote)"
-    period: "July 2023 to present"
-    summary: "Back-end development for client platforms in mortgage lending, construction and e-commerce, using Fastify, NestJS, MySQL and SQL Server."
+    period: "July 2023 to December 2024, June 2026 to October 2026"
+    summary: "Back-end development for client platforms in construction, mortgage lending and product listing, using Fastify, NestJS, MySQL and SQL Server."
     highlights:
       - "Built a three-channel notification module (email, in-app, push) in NestJS for MortgAIge, with 19 endpoints and 49 Jest test cases."
-      - "Owned the finance modules of a construction management system that is in production and used daily: 70 endpoints and 18 tables in a team of 6."
+      - "Owned the finance modules of a construction management system that is in production and used daily, building 70 endpoints across 15 modules and designing 18 tables in a team of 6."
       - "Built the complete back end for a deals platform as sole developer: 100 endpoints and 16 tables."
     projects: ["mortgaige-notifications", "construction-management-system", "deals-platform-api"]
 
@@ -19,7 +19,7 @@ roles:
     period: "January 2024 to December 2024"
     summary: "Laravel and Vue 3 development on Boss Boleh's business platform, covering data sync between systems, Stripe payments and subscriptions."
     highlights:
-      - "Rebuilt a 2,617-line legacy PHP sync script as a Laravel service that ran 18% faster, against 3,000+ real company records."
+      - "Migrated a 2,617-line procedural PHP sync script to Laravel 10. The sync ran 18% faster than the legacy script and worked with a production database of 3,000+ real company records."
       - "Fixed a double-payment problem on public invoices with a server-side payment lock using Stripe PaymentIntents and webhooks."
       - "Added UTM attribution across registrations and Stripe subscriptions, used by the marketing team for campaign reporting."
     projects: ["spc-data-sync", "e-invoicing-platform"]
@@ -29,9 +29,9 @@ roles:
     type: "Full-time contract"
     location: "Malaysia (remote)"
     period: "May 2023 to December 2023"
-    summary: "Built internal tools for the development team in Laravel, as sole developer with senior code review."
+    summary: "Built internal tools in Laravel, as sole developer with senior code review."
     highlights:
-      - "Built a central OAuth 2.0 single sign-on server that replaced separate logins across four internal applications, serving 100+ users."
+      - "Built a central single sign-on server that replaced separate logins across four internal applications, serving 100+ users."
       - "Built Code Share, an internal documentation platform with search and revision history, used by 25+ developers."
     projects: ["sso-server", "code-share"]
 

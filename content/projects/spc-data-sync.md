@@ -3,7 +3,7 @@ title: "SPC Data Sync Service"
 company: "Boss Boleh Sdn. Bhd."
 client: "Internal (Boss Boleh)"
 role: "Sole developer, code reviewed by a senior developer"
-summary: "Rebuilt a 2,600-line procedural PHP script as a Laravel 10 service that syncs company records from MySQL to SQL Server. 18% faster, with no duplicates on re-runs."
+summary: "Rebuilt a 2,617-line procedural PHP script as a Laravel 10 service that syncs company records from MySQL to SQL Server. 18% faster, with no duplicates on re-runs."
 tags: ["PHP", "Laravel", "MySQL", "MS SQL Server", "Eloquent", "DTO pattern"]
 status: "Ran in production against 3,000+ real company records"
 links: {}
@@ -31,7 +31,7 @@ Sole developer. I analysed the undocumented legacy script, designed the new stru
 
 ## What I built
 
-- Split the 2,600-line procedural script into service classes, 20 single-purpose traits, 11 Eloquent models and one shared sync routine.
+- Split the 2,617-line procedural script into service classes, 20 single-purpose traits, 11 Eloquent models and one shared sync routine.
 - MySQL and SQL Server connections configured side by side, reading from Boss Boleh and writing to SPC in the same run.
 - 11 Eloquent models on SQL Server with custom primary keys and no timestamps, mapping Laravel onto SPC's existing schema without changing it.
 - 11 DTO classes to standardise data mapping between the two databases, with validation and default values.
