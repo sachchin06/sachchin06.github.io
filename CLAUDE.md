@@ -19,7 +19,7 @@ Personal portfolio for Sachchithananthan Kaneswaran, built with Astro (static ou
 - `src/components/`: one component per home page section, plus `ProjectCard`, `Gallery`, `TagList`, `Icon`, `Todo`.
 - `src/pages/`: `index.astro` (single scrolling page), `projects/[slug].astro` (detail pages), `404.astro`.
 - `src/styles/global.css`: colour tokens for light and dark themes, base styles.
-- `public/`: favicon, Open Graph image, robots.txt, and the CV PDF (`sachchithananthan-kaneswaran-cv.pdf`) once added.
+- `public/`: favicon, Open Graph image, robots.txt, and the CV PDF (`Sachchithananthan_Kaneswaran_CV.pdf`).
 - `scripts/make-images.mjs`: regenerates favicon PNG/ICO and the Open Graph image from `content/about.md`.
 - `scripts/contrast.mjs`: checks WCAG AA contrast for the colour tokens. Update it if colours change.
 

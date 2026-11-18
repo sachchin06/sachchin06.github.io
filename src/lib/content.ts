@@ -31,7 +31,7 @@ export function showClient(client: string) {
 }
 
 // The CV button links here once the PDF is added to /public.
-export const CV_FILE = 'sachchithananthan-kaneswaran-cv.pdf';
+export const CV_FILE = 'Sachchithananthan_Kaneswaran_CV.pdf';
 export const CV_PATH = `/${CV_FILE}`;
 // Resolved from the project root, because this module is bundled at build time.
 export const hasCv = () => existsSync(join(process.cwd(), 'public', CV_FILE));
